@@ -1,0 +1,15 @@
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\bin\Debug\net6.0\BackendLab.Persistence.deps.json
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\bin\Debug\net6.0\BackendLab.Persistence.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\bin\Debug\net6.0\BackendLab.Persistence.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\bin\Debug\net6.0\BackendLab.Domain.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\bin\Debug\net6.0\BackendLab.Domain.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.csproj.AssemblyReference.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.AssemblyInfoInputs.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.AssemblyInfo.cs
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendL.B0D26661.Up2Date
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\refint\BackendLab.Persistence.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\BackendLab.Persistence.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Persistence\obj\Debug\net6.0\ref\BackendLab.Persistence.dll

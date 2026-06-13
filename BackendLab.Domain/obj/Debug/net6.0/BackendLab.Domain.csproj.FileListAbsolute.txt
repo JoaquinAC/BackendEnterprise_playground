@@ -1,0 +1,11 @@
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\bin\Debug\net6.0\BackendLab.Domain.deps.json
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\bin\Debug\net6.0\BackendLab.Domain.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\bin\Debug\net6.0\BackendLab.Domain.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\BackendLab.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\BackendLab.Domain.AssemblyInfoInputs.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\BackendLab.Domain.AssemblyInfo.cs
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\BackendLab.Domain.csproj.CoreCompileInputs.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\BackendLab.Domain.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\refint\BackendLab.Domain.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\BackendLab.Domain.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Domain\obj\Debug\net6.0\ref\BackendLab.Domain.dll

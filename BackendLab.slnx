@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BackendLab.Application/BackendLab.Application.csproj" />
+  <Project Path="BackendLab.csproj" />
+  <Project Path="BackendLab.Domain/BackendLab.Domain.csproj" />
+  <Project Path="BackendLab.Infrastructure/BackendLab.Infrastructure.csproj" />
+  <Project Path="BackendLab.Persistence/BackendLab.Persistence.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\bin\Debug\net6.0\BackendLab.Infrastructure.deps.json
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\bin\Debug\net6.0\BackendLab.Infrastructure.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\bin\Debug\net6.0\BackendLab.Infrastructure.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\bin\Debug\net6.0\BackendLab.Domain.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\bin\Debug\net6.0\BackendLab.Domain.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.AssemblyInfo.cs
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendL.DA49ED7C.Up2Date
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\refint\BackendLab.Infrastructure.dll
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\BackendLab.Infrastructure.pdb
+C:\Users\75489180\Desktop\BackendLab\BackendLab.Infrastructure\obj\Debug\net6.0\ref\BackendLab.Infrastructure.dll
